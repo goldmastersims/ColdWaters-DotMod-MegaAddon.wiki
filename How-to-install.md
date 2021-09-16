@@ -1,0 +1,3 @@
+To install, download the latest release in the releases page, create an override folder in Cold Waters' StreamingAssets folder, unzip, and then copy the contents of ColdWaters-DotMod-MegaAddon to Cold Waters/ColdWaters_Data/StreamingAssets/override in your Cold Waters install folder.
+
+This modpack is continuously being updated to comply with the latest bleeding edge releases of DotMod, so please check back frequently.
